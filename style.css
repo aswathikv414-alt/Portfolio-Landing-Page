@@ -1,0 +1,78 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:#222;
+    padding:15px 30px;
+}
+
+nav h2{
+    color:white;
+}
+
+ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+a:hover{
+    color:yellow;
+}
+
+.hero{
+    text-align:center;
+    padding:80px;
+    background-color:lightblue;
+}
+
+.hero button{
+    padding:10px 20px;
+    background-color:blue;
+    color:white;
+    border:none;
+}
+
+.hero button:hover{
+    background-color:green;
+}
+
+.about{
+    padding:40px;
+    text-align:center;
+}
+
+.skills{
+    padding:40px;
+    text-align:center;
+}
+
+.skill-box{
+    display:inline-block;
+    margin:10px;
+    padding:15px 25px;
+    background-color:blue;
+    color:white;
+    border-radius:8px;
+}
+
+.skill-box:hover{
+    background-color:green;
+}
+
+footer{
+    text-align:center;
+    background-color:#222;
+    color:white;
+    padding:15px;
+}
